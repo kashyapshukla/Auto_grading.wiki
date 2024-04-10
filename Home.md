@@ -1,5 +1,5 @@
 
-`# GradeMaster: AI-Powered Assignment Grading System - New York Institute of Technology Capstone Project
+# GradeMaster: AI-Powered Assignment Grading System - New York Institute of Technology Capstone Project
 
 <p align="left">
  <img width="200" height="180" src="https://github.com/kashyapshukla/Auto_grading/blob/main/frontend/src/assets/Images/logo-png%20(6).jpg">
