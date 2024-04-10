@@ -73,7 +73,7 @@ By combining cutting-edge technology with practical use cases like teaching assi
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://your-domain.com/path/to/express-js-logo.png" title="Express.js" alt="Express.js" width="120" height="120"/>
+      <img src="https://www.bairesdev.com/wp-content/uploads/2021/07/Expressjs.svg" title="Express.js" alt="Express.js" width="120" height="120"/>
       <br />Express.js
     </td>
     
@@ -104,7 +104,7 @@ By combining cutting-edge technology with practical use cases like teaching assi
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
    <td align="center" valign="center">
-      <img src="https://your-domain.com/path/to/mongodb-logo.png" title="MongoDB" alt="MongoDB" width="120" height="120"/>
+      <img src="https://1000logos.net/wp-content/uploads/2020/08/MongoDB-Logo.png" title="MongoDB" alt="MongoDB" width="120" height="120"/>
       <br />MongoDB
     </td>
   </tr>
