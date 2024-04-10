@@ -1,4 +1,4 @@
-Welcome to the Auto_grading wiki!
+
 `# GradeMaster: AI-Powered Assignment Grading System - New York Institute of Technology Capstone Project
 
 <p align="left">
