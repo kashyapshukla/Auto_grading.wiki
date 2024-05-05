@@ -41,7 +41,7 @@ By combining cutting-edge technology with practical use cases like teaching assi
       <p>Himani Parikh</p>
     </td>
     <td>
-      <img src="https://github.com/kashyapshukla/Auto_grading/blob/main/frontendcg/src/assets/Images/WhatsApp%20Image%202024-03-30%20at%202.03.27%20AM%20-%20Kashyap%20Shukla.jpg" alt="Teammate 2 Photo" width=200px height=200px>
+      <img src="https://avatars.githubusercontent.com/u/66747576?s=400&u=e7fc8a3f6ba06833200dbdd8b4879859b75c3996&v=4" alt="Teammate 2 Photo" width=200px height=200px>
       <p>Kashyap Shukla</p>
     </td>
   </tr>
