@@ -48,6 +48,14 @@ By combining cutting-edge technology with practical use cases like teaching assi
 </table>
 
 
+# Project Documents
+<div>
+
+  <ul>
+    <li><a href="project_report.pdf" target="_blank">Project Report</a></li>
+    <li><a href="project_presentation.pptx" target="_blank">Project Presentation</a></li>
+  </ul>
+</div>
 
 ***
 # Languages and Tools
