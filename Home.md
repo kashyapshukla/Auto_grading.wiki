@@ -13,7 +13,7 @@ Additionally, Grademaster features a secure authentication system powered by Goo
 
 By combining cutting-edge technology with practical use cases like teaching assistants and graders, Grademaster revolutionizes the assignment grading experience, making it more efficient, accurate, and user-friendly. With Grademaster, educators can focus on providing valuable feedback and support to students, ultimately enhancing the learning experience for all parties involved.
 ***
-## Key features:
+
 ## Key features:
 1. Automated Grading: Implement an automated grading system leveraging advanced language models and APIs to efficiently grade assignments and assessments.
 2. Google Authentication: Integrate a secure authentication system using Google authentication to ensure access security and user authentication for grading purposes.
