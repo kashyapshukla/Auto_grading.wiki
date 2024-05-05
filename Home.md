@@ -31,11 +31,22 @@ By combining cutting-edge technology with practical use cases like teaching assi
 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
-<tr>
-    
+  <tr>
+    <td>
+      <img src="mentor_photo.jpg" alt="Mentor Photo" style="width:150px;height:150px;">
+      <p>Mentor Name</p>
+    </td>
+    <td>
+      <img src="teammate1_photo.jpg" alt="Teammate 1 Photo" style="width:150px;height:150px;">
+      <p>Teammate 1 Name</p>
+    </td>
+    <td>
+      <img src="teammate2_photo.jpg" alt="Teammate 2 Photo" style="width:150px;height:150px;">
+      <p>Teammate 2 Name</p>
+    </td>
   </tr>
-   
 </table>
+
 
 
 ***
