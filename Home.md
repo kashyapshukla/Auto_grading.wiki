@@ -52,8 +52,8 @@ By combining cutting-edge technology with practical use cases like teaching assi
 <div>
 
   <ul>
-    <li><a href="project_report.pdf" target="_blank">Project Report</a></li>
-    <li><a href="project_presentation.pptx" target="_blank">Project Presentation</a></li>
+    <li><a href="https://docs.google.com/document/d/1AU11XWqpGu_7Cz5wishAz3wiUwZYDFAKQAmB8VsOHlU/edit?usp=sharing" target="_blank">Project Report</a></li>
+    <li><a href="https://pitch.com/v/grademaster-k9s83x" target="_blank">Project Presentation</a></li>
   </ul>
 </div>
 
