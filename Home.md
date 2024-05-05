@@ -33,7 +33,7 @@ By combining cutting-edge technology with practical use cases like teaching assi
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td>
-      <img src="frontendcg/src/assets/Images/wli20.jpg" alt="Mentor Photo" style="width:150px;height:150px;">
+      <img src="https://github.com/kashyapshukla/Auto_grading/blob/main/frontendcg/src/assets/Images/wli20.jpg" alt="Mentor Photo" style="width:150px;height:150px;">
       <p> Wenjia Li(Mentor)</p>
     </td>
     <td>
@@ -41,7 +41,7 @@ By combining cutting-edge technology with practical use cases like teaching assi
       <p>Himani Parikh</p>
     </td>
     <td>
-      <img src="frontendcg/src/assets/Images/WhatsApp Image 2024-03-30 at 2.03.27 AM - Kashyap Shukla.jpg" alt="Teammate 2 Photo" style="width:150px;height:150px;">
+      <img src="https://github.com/kashyapshukla/Auto_grading/blob/main/frontendcg/src/assets/Images/WhatsApp%20Image%202024-03-30%20at%202.03.27%20AM%20-%20Kashyap%20Shukla.jpg" alt="Teammate 2 Photo" style="width:150px;height:150px;">
       <p>Kashyap Shukla</p>
     </td>
   </tr>
